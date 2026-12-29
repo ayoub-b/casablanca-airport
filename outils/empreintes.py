@@ -7,7 +7,7 @@ for a, ds, fs in os.walk(D):
     ds[:] = [d for d in ds if d not in ('.git', 'outils')]
     for f in fs:
         p = os.path.relpath(os.path.join(a, f), D).replace(os.sep, '/')
-        if p in ('sw.js', 'fichiers.json', '.nojekyll') or p.endswith(('.txt', '.md')): continue
+        if f.startswith('.') or p in ('sw.js', 'fichiers.json') or p.endswith(('.txt', '.md')): continue
         b = open(os.path.join(D, p), 'rb').read()
         F[p], P[p] = hashlib.sha256(b).hexdigest()[:16], len(b)
 v = hashlib.sha256(json.dumps(F, sort_keys=True).encode()).hexdigest()[:10]

@@ -1,7 +1,6 @@
 {
- "version": "32b1b5b971",
+ "version": "63239ffdcd",
  "fichiers": {
-  ".gitattributes": "705fd4d6451a31d3",
   "aero.js": "6c402708d8bebdba",
   "assets/people/driss.json": "f6d9d8e8e3e6dba4",
   "assets/people/driss.webp": "0d74eedb7dbad2a1",
@@ -71,7 +70,6 @@
   "vendor/three.module.js": "a8894a2da424bbce"
  },
  "poids": {
-  ".gitattributes": 8,
   "installer.js": 5033,
   "index.html": 18050,
   "manifest.webmanifest": 705,
